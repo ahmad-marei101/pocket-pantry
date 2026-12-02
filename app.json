@@ -1,0 +1,11 @@
+{
+  "expo": {
+    "name": "Pocket Pantry",
+    "slug": "pocket-pantry",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "automatic",
+    "ios": { "bundleIdentifier": "com.example.pocketpantry", "supportsTablet": true },
+    "android": { "package": "com.example.pocketpantry" }
+  }
+}
